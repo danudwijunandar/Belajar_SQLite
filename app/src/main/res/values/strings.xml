@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Belajar SQLite</string>
+
+    <string name="date">Tanggal</string>
+    <string name="title">Judul</string>
+    <string name="content">Deskripsi</string>
+    <string name="delete">Hapus</string>
+    <string name="submit">Simpan</string>
+</resources>
